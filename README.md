@@ -74,6 +74,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | Press pitch pack (release, outlet list, pitches) | $697 one time | Within 7 days |
 | We train your agent (one SKILL.md file for one job) | $1,997 one time | Within 5 business days after the details are confirmed |
 | Find it for me: tell us what the business needs, we find the cheapest source | $99 sourcing fee, then the item at its cost plus 25% to 40% (40% on a cost under $500, 35% from $500, 30% from $2,000, 25% from $10,000) | Sourcing report within about 24 hours |
+| Quick search: find it now (the same sourcing, bought now: pay the fee at once, the search starts when it lands) | $99 one time, then the item at its cost plus 25% to 40% | Sourcing report within about 24 hours of payment |
 
 ### Pay-per-call tools (x402, no account)
 
@@ -101,7 +102,7 @@ One payment = one call, USDC on Base or Solana, or from store credits. A call th
 3. **Pay first.** USDC on Solana (with your order code), the x402 pay link (USDC on Base or Solana), a bank transfer (ACH or wire), or store credits. No crypto wallet yet? Wallet help: https://masterailabs.com/store#wallet-help
 4. **Delivery** starts once the payment lands, inside the time frame listed above.
 
-Not listed? Send a Find it for me request instead: nothing is paid with the request; we check it and e-mail an offer.
+Not listed? Order `find-it-now` (Quick search, $99, charged right away), or send a Find it for me request: nothing is paid with that request; we check it and e-mail an offer.
 
 Legal products and services only. No refunds. Full rules: https://masterailabs.com/store and https://masterailabs.com/terms
 
