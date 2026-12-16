@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "masterailabs-store": {
+      "url": "https://masterailabs.com/api/mcp"
+    }
+  }
+}
