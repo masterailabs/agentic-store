@@ -1,0 +1,11 @@
+{
+  "name": "masterailabs-store",
+  "description": "Read-only MCP door to the Master AI Labs agentic store: 20 fixed-price business services with live prices, order steps and payment options. English and Spanish.",
+  "version": "1.0.0",
+  "author": { "name": "Master AI Labs", "email": "support@masterailabs.com" },
+  "homepage": "https://masterailabs.com/store",
+  "repository": "https://github.com/masterailabs/agentic-store",
+  "keywords": ["mcp", "store", "small-business", "websites", "leads", "x402", "agents"],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json"
+}
