@@ -90,10 +90,20 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 
 | Tool | Price per call |
 |---|---|
-| `security_headers`: security headers check of a website | $0.10 |
-| `email_domain_check`: e-mail domain check (MX, SPF, DMARC) | $0.10 |
-| `website_check`: website check | $0.25 |
-| `contact_finder`: contact finder for a business | $0.25 |
+| `security_headers`: Security headers check | $0.01 |
+| `email_domain_check`: E-mail domain check | $0.02 |
+| `website_check`: Website check | $0.02 |
+| `contact_finder`: Business contact finder | $0.02 |
+| `ssl_certificate_check`: SSL certificate check | $0.01 |
+| `dns_health_check`: DNS health check | $0.01 |
+| `email_security_check`: E-mail security check (DKIM, MTA-STS, TLS-RPT, BIMI) | $0.02 |
+| `redirect_check`: Redirect check | $0.01 |
+| `broken_link_check`: Broken link check | $0.02 |
+| `site_exposure_check`: Site exposure check | $0.01 |
+| `tech_stack_detect`: Tech stack detector | $0.01 |
+| `domain_age_check`: Domain age and registration check | $0.01 |
+| `ai_readiness_check`: AI search readiness check | $0.03 |
+| `full_site_scan`: Full site scan (all checks in one call) | $0.05 |
 
 One payment = one call, USDC on Base or Solana, or from store credits. A call that cannot answer charges nothing. Checked business leads are sold per lead by industry through the same door.
 
