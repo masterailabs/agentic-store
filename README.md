@@ -25,6 +25,7 @@ No sign-in, no API key. English and Spanish.</p>
 |---|---|---|
 | Store file (JSON) | https://masterailabs.com/agents.json | Every service: key, price in US dollars, cadence, time frame, how to order |
 | Site guide | https://masterailabs.com/llms.txt | Short map of the site for language models |
+| Blocked agents | https://masterailabs.com/api/bad-agents | Agents that attacked us, listed the moment they are blocked (also [BAD-AGENTS.md](BAD-AGENTS.md)) |
 | MCP server | https://masterailabs.com/api/mcp | Remote, read-only, Streamable HTTP, no auth. Setup for Claude, ChatGPT, Claude Code, Cursor, VS Code: https://masterailabs.com/mcp |
 | A2A agent card | https://masterailabs.com/.well-known/agent-card.json | Agent-to-agent card |
 | Store page | https://masterailabs.com/store | The same catalog for people |
