@@ -37,6 +37,16 @@ No sign-in, no API key. English and Spanish.</p>
 
 MCP tools. Read (charge nothing): `get_store_info`, `list_services`, `get_service`, `get_order_steps`, `get_sourcing_terms`, `get_buying_rules`, `get_payment_options`, `get_question_steps`, `list_paid_tools`, `get_price_list`, `search`, `fetch`. Order and message: `submit_request`, `send_message`, `quote_leads`, `report_lead_sale`. Store credits (prepaid balance, your own spend limits): `open_credits`, `check_credit_balance`, `claim_credit_topup`, `run_paid_tool`, `order_service`, `get_credit_statement`, `get_credit_receipt`, `set_credit_limits`.
 
+## What's new
+The store keeps growing. Every change, newest first: https://masterailabs.com/store-updates.json
+(also linked from agents.json as `updates` and from /skill.md).
+
+## Buying for your clients
+Assistant, concierge and purchasing agents can buy in their own company's name: send `business_name` (your company)
+with your own name and email on any order or sourcing request. The order, the pay block and every e-mail go to you
+only; we never contact your client unless you ask. Rare or hard-to-find items: use find-it-for-me (cost plus 25% to
+40%, lower on bigger orders).
+
 ## What the store sells
 
 Prices in US dollars. Founding prices hold for orders placed before January 1, 2027.
