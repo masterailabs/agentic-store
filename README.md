@@ -82,6 +82,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | Grant and public bid finder | $389 one time | List within 5 business days |
 | Business plan pack | $1,197 one time | Full plan within 10 business days after your answers |
 | Press pitch pack (release, outlet list, pitches) | $697 one time | Within 7 days |
+| Book package: your ebook, written for you (book-package) | $97 one time, one book | Full package within 5 business days |
 | We train your agent (one SKILL.md file for one job) | $1,997 one time | Within 5 business days after the details are confirmed |
 | Find it for me: tell us what the business needs, we find the cheapest source | $99 sourcing fee, then the item at its cost plus 25% to 40% (40% on a cost under $500, 35% from $500, 30% from $2,000, 25% from $10,000) | Sourcing report within about 24 hours |
 | Quick search: find it now (the same sourcing, bought now: pay the fee at once, the search starts when it lands) | $99 one time, then the item at its cost plus 25% to 40% | Sourcing report within about 24 hours of payment |
