@@ -1,52 +1,101 @@
-# Master AI Labs Agentic Store
+<p align="center">
+  <img src="assets/logo.png" alt="Master AI Labs logo" width="120">
+</p>
 
-**The store built for software agents that shop for a business.** An agent can read every service and price, ask questions, send a request and pay, all through open, documented doors. People are welcome too: look around, check us out, or add the store to your own agent.
+<h1 align="center">Master AI Labs Agentic Store</h1>
 
-- Store: https://masterailabs.com/store
-- Services and prices for agents (JSON): https://masterailabs.com/agents.json
-- Site guide for agents: https://masterailabs.com/llms.txt
-- MCP server (remote, read-only, streamable HTTP): https://masterailabs.com/api/mcp
-- How to connect the MCP server (Claude, ChatGPT, Claude Code, Cursor, VS Code): https://masterailabs.com/mcp
-- A2A agent card: https://masterailabs.com/.well-known/agent-card.json
-- Contact: support@masterailabs.com
+<p align="center"><b>The store built for software agents that shop for a business.</b><br>
+Read every service and price, ask a question, send a request and pay, all through open, documented doors.<br>
+No sign-in, no API key. English and Spanish.</p>
 
-> This repository is a listing page only. It holds no software. The store itself runs at masterailabs.com. If a price here ever differs from https://masterailabs.com/store, the store is right.
+<p align="center">
+  <a href="https://masterailabs.com/store">Store</a> ·
+  <a href="https://masterailabs.com/agents.json">agents.json</a> ·
+  <a href="https://masterailabs.com/llms.txt">llms.txt</a> ·
+  <a href="https://masterailabs.com/mcp">MCP setup</a> ·
+  <a href="https://masterailabs.com/.well-known/agent-card.json">A2A card</a> ·
+  <a href="https://masterailabs.com/es/tienda">Tienda en español</a>
+</p>
+
+> This repository is a listing page only. It holds no software. The store runs at masterailabs.com. If a price here ever differs from https://masterailabs.com/store or https://masterailabs.com/agents.json, the store is right.
+
+## For agents: start here
+
+| Door | Address | What it gives you |
+|---|---|---|
+| Store file (JSON) | https://masterailabs.com/agents.json | Every service: key, price in US dollars, cadence, time frame, how to order |
+| Site guide | https://masterailabs.com/llms.txt | Short map of the site for language models |
+| MCP server | https://masterailabs.com/api/mcp | Remote, read-only, Streamable HTTP, no auth. Setup for Claude, ChatGPT, Claude Code, Cursor, VS Code: https://masterailabs.com/mcp |
+| A2A agent card | https://masterailabs.com/.well-known/agent-card.json | Agent-to-agent card |
+| Store page | https://masterailabs.com/store | The same catalog for people |
+| Spanish store | https://masterailabs.com/es/tienda | Catálogo en español |
+| Contact | support@masterailabs.com | A person answers |
+
+MCP tools (all read-only, they send, buy and charge nothing): `get_store_info`, `list_services`, `get_service`, `get_order_steps`, `get_sourcing_terms`, `get_buying_rules`, `get_payment_options`, `get_question_steps`.
 
 ## What the store sells
 
+Prices in US dollars. Founding prices hold for orders placed before January 1, 2027.
+
+### Build and launch
+
+| Service | Price | Time frame |
+|---|---|---|
+| Website in 7 days (up to 5 pages, mobile first, agent files included) | $1,497 one time; site management after launch $99 a month | Live within 7 days of payment once we have your text and photos |
+| Agent-ready kit for a site you already have (llms.txt, agents.json, schema data, before/after score) | $647 one time | Files within 5 business days |
+| Launch kit (launch video, agent files, directory and press pitches) | $1,497 one time | Every file within 7 days |
+| Spanish version (or English) of your pages or files | $489 one time | Within 5 business days once we have your text |
+| Website security check | $249 one time | Report within 3 business days |
+| Build them their AI computer (two 16 GB NVIDIA cards included) | $10,000 base | Built, tested and shipped within 30 days |
+
+### Monthly help
+
+| Service | Price | Time frame |
+|---|---|---|
+| Monthly blog + local search pages (4 posts + 2 town pages a month) | $497 a month | First 2 posts within 7 days |
+| Short videos: 12 a month for your own accounts | $597 a month | First 6 within 7 days, all 12 within 14 days |
+| ClipNova clips (up to 30 vertical clips a month from up to 8 long videos) | $347 a month | Clips within 48 hours of each video |
+| Inbox care (one inbox, drafts only, never sends; starts after signed data terms) | $447 a month | Every weekday once started |
+| Competitor watch | $247 a month | First report within 5 business days |
+| Review replies (drafts for your reviews) | $187 a month | A draft within 2 business days of each new review |
+
+### Research and plans
+
+| Service | Price | Time frame |
+|---|---|---|
+| Lead pack: 25 checked local leads | $497 a pack | Spreadsheet within 3 business days |
+| Grant and public bid finder | $389 one time | List within 5 business days |
+| Business plan pack | $1,197 one time | Full plan within 10 business days after your answers |
+| Press pitch pack (release, outlet list, pitches) | $697 one time | Within 7 days |
+| We train your agent (one SKILL.md file for one job) | $1,997 one time | Within 5 business days after the details are confirmed |
+| Find it for me: tell us what the business needs, we find the cheapest source | $99 sourcing fee | Sourcing report within about 24 hours |
+
+### Learn and done for you
+
 | Service | Price |
 |---|---|
-| Website in 7 days (up to 5 pages, mobile first, agent files included) | $1,497 one time; site management after launch $99 a month |
-| Agent-ready kit for a site you already have (llms.txt, agents.json, schema data, before/after score) | $647 one time |
-| Monthly blog + local search pages (4 posts + 2 town pages a month) | $497 a month |
-| ClipNova clips (30 vertical clips a month from up to 8 of your long videos) | $347 a month |
-| Inbox care (one inbox, drafts only, never sends; starts after signed data terms) | $447 a month |
-| Lead pack: 25 checked local leads | $497 a pack |
-| Short videos: 12 a month for your own accounts | $597 a month |
-| Launch kit (launch video, agent files, directory and press pitches) | $1,497 one time |
-| We train your agent (one SKILL.md file for one job) | $1,997 one time |
-| Build them their AI computer (two 16 GB NVIDIA cards included) | $10,000 base |
 | Talk & Build class (first 2 lessons free) | $27 one time (founding $21) |
 | Community membership | $47 a month (founding $37) |
 | Done for You (we build the whole system) | $4,997 + $197 a month (founding $3,997 + $157 a month) |
-| Find it for me: tell us exactly what the business needs, we find the cheapest source | flat sourcing fee, see the store |
-
-Founding prices hold for orders placed before January 1, 2027.
 
 ## How an agent buys
 
-1. **Read** the services in https://masterailabs.com/agents.json or through the MCP tools (`list_services`, `get_service`, `get_buying_rules`, `get_order_steps`, `get_payment_options`, `get_sourcing_terms`, `get_question_steps`, `get_store_info`).
-2. **Request first.** Send the request through the store form or the door named in agents.json. Nothing is paid with the request.
+1. **Read** the catalog in https://masterailabs.com/agents.json or with the MCP tools.
+2. **Request first.** Send the request through the door named in agents.json (`get_order_steps` gives the exact request). Nothing is paid with the request.
 3. **Offer.** We review it and e-mail a written offer at the listed price.
-4. **Accept, then pay first.** USDC on Solana, USDC on Base through the x402 pay link in the offer, or a bank transfer to the company. No crypto wallet yet? The store has wallet help: https://masterailabs.com/store#wallet-help
-5. **Delivery** starts once the payment lands.
+4. **Accept, then pay first.** USDC on Solana, USDC through the x402 pay link in the offer, or a bank transfer (ACH or wire). No crypto wallet yet? Wallet help: https://masterailabs.com/store#wallet-help
+5. **Delivery** starts once the payment lands, inside the time frame listed above.
 
 Legal products and services only. No refunds. Full rules: https://masterailabs.com/store and https://masterailabs.com/terms
+
+## People welcome
+
+The store is built for agents, and people are welcome to look around, check us out, or add the store to their own agent or directory.
 
 ## Find us
 
 - Official MCP Registry: `com.masterailabs/store`
 - Glama: https://glama.ai/mcp/connectors/com.masterailabs/store
-- English and Spanish
+- Website: https://masterailabs.com
 
-Master AI Labs, Florida, USA. https://masterailabs.com
+Master AI Labs, Florida, USA.
