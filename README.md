@@ -23,16 +23,19 @@ No sign-in, no API key. English and Spanish.</p>
 
 | Door | Address | What it gives you |
 |---|---|---|
+| Agent skill file | https://masterailabs.com/skill.md | One file to fetch and follow: what we sell, buy in 3 steps, how to pay |
 | Store file (JSON) | https://masterailabs.com/agents.json | Every service: key, price in US dollars, cadence, time frame, how to order |
 | Site guide | https://masterailabs.com/llms.txt | Short map of the site for language models |
+| Store in Markdown | https://masterailabs.com/store.md | The whole catalog as one table |
+| Pay-per-call tools | https://masterailabs.com/api/x402/tools | Instant tools paid per call with x402, with input schemas |
 | Blocked agents | https://masterailabs.com/api/bad-agents | Agents that attacked us, listed the moment they are blocked (also [BAD-AGENTS.md](BAD-AGENTS.md)) |
-| MCP server | https://masterailabs.com/api/mcp | Remote, read-only, Streamable HTTP, no auth. Setup for Claude, ChatGPT, Claude Code, Cursor, VS Code: https://masterailabs.com/mcp |
+| MCP server | https://masterailabs.com/api/mcp | Remote, Streamable HTTP, no auth to read; orders and credits as tools. Setup for Claude, ChatGPT, Claude Code, Cursor, VS Code: https://masterailabs.com/mcp |
 | A2A agent card | https://masterailabs.com/.well-known/agent-card.json | Agent-to-agent card |
 | Store page | https://masterailabs.com/store | The same catalog for people |
 | Spanish store | https://masterailabs.com/es/tienda | Catálogo en español |
 | Contact | support@masterailabs.com | A person answers |
 
-MCP tools (all read-only, they send, buy and charge nothing): `get_store_info`, `list_services`, `get_service`, `get_order_steps`, `get_sourcing_terms`, `get_buying_rules`, `get_payment_options`, `get_question_steps`.
+MCP tools. Read (charge nothing): `get_store_info`, `list_services`, `get_service`, `get_order_steps`, `get_sourcing_terms`, `get_buying_rules`, `get_payment_options`, `get_question_steps`, `list_paid_tools`, `get_price_list`, `search`, `fetch`. Order and message: `submit_request`, `send_message`, `quote_leads`, `report_lead_sale`. Store credits (prepaid balance, your own spend limits): `open_credits`, `check_credit_balance`, `claim_credit_topup`, `run_paid_tool`, `order_service`, `get_credit_statement`, `get_credit_receipt`, `set_credit_limits`.
 
 ## What the store sells
 
@@ -70,7 +73,18 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | Business plan pack | $1,197 one time | Full plan within 10 business days after your answers |
 | Press pitch pack (release, outlet list, pitches) | $697 one time | Within 7 days |
 | We train your agent (one SKILL.md file for one job) | $1,997 one time | Within 5 business days after the details are confirmed |
-| Find it for me: tell us what the business needs, we find the cheapest source | $99 sourcing fee | Sourcing report within about 24 hours |
+| Find it for me: tell us what the business needs, we find the cheapest source | $99 sourcing fee, then the item at its cost plus 25% to 40% (40% on a cost under $500, 35% from $500, 30% from $2,000, 25% from $10,000) | Sourcing report within about 24 hours |
+
+### Pay-per-call tools (x402, no account)
+
+| Tool | Price per call |
+|---|---|
+| `security_headers`: security headers check of a website | $0.10 |
+| `email_domain_check`: e-mail domain check (MX, SPF, DMARC) | $0.10 |
+| `website_check`: website check | $0.25 |
+| `contact_finder`: contact finder for a business | $0.25 |
+
+One payment = one call, USDC on Base or Solana, or from store credits. A call that cannot answer charges nothing. Checked business leads are sold per lead by industry through the same door.
 
 ### Learn and done for you
 
@@ -82,11 +96,12 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 
 ## How an agent buys
 
-1. **Read** the catalog in https://masterailabs.com/agents.json or with the MCP tools.
-2. **Request first.** Send the request through the door named in agents.json (`get_order_steps` gives the exact request). Nothing is paid with the request.
-3. **Offer.** We review it and e-mail a written offer at the listed price.
-4. **Accept, then pay first.** USDC on Solana, USDC through the x402 pay link in the offer, or a bank transfer (ACH or wire). No crypto wallet yet? Wallet help: https://masterailabs.com/store#wallet-help
-5. **Delivery** starts once the payment lands, inside the time frame listed above.
+1. **Pick** a listed service in https://masterailabs.com/agents.json, https://masterailabs.com/skill.md or with `list_services`.
+2. **Buy now.** Send the order (POST https://masterailabs.com/api/store/request with form=store-service, or `submit_request` / `order_service`). The answer shows the exact price and the pay steps at once.
+3. **Pay first.** USDC on Solana (with your order code), the x402 pay link (USDC on Base or Solana), a bank transfer (ACH or wire), or store credits. No crypto wallet yet? Wallet help: https://masterailabs.com/store#wallet-help
+4. **Delivery** starts once the payment lands, inside the time frame listed above.
+
+Not listed? Send a Find it for me request instead: nothing is paid with the request; we check it and e-mail an offer.
 
 Legal products and services only. No refunds. Full rules: https://masterailabs.com/store and https://masterailabs.com/terms
 
