@@ -44,6 +44,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 |---|---|---|
 | Website in 7 days (up to 5 pages, mobile first, agent files included) | $1,497 one time; site management after launch $99 a month | Live within 7 days of payment once we have your text and photos |
 | Agent-ready kit for a site you already have (llms.txt, agents.json, schema data, before/after score) | $647 one time | Files within 5 business days |
+| Agent door for your store, we host it (read-only MCP server + agents.json + llms.txt, your public catalog only) | $1,297 one time setup + $89 a month hosting | Live within 10 business days after we get your product list |
 | Launch kit (launch video, agent files, directory and press pitches) | $1,497 one time | Every file within 7 days |
 | Spanish version (or English) of your pages or files | $489 one time | Within 5 business days once we have your text |
 | Website security check | $249 one time | Report within 3 business days |
