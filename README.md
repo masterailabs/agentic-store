@@ -92,7 +92,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | Tool | Price per call |
 |---|---|
 | `security_headers`: Security headers check | $0.01 |
-| `email_domain_check`: E-mail domain check | $0.02 |
+| `email_domain_check`: E-mail domain check | $0.01 |
 | `website_check`: Website check | $0.02 |
 | `contact_finder`: Business contact finder | $0.02 |
 | `ssl_certificate_check`: SSL certificate check | $0.01 |
@@ -102,7 +102,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | `broken_link_check`: Broken link check | $0.01 |
 | `site_exposure_check`: Site exposure check | $0.02 |
 | `tech_stack_detect`: Tech stack detector | $0.01 |
-| `domain_age_check`: Domain age and registration check | $0.01 |
+| `domain_age_check`: Domain age and registration check | $0.02 |
 | `ai_readiness_check`: AI search readiness check | $0.02 |
 | `full_site_scan`: Full site scan (all checks in one call) | $0.05 |
 
