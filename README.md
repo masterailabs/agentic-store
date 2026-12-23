@@ -120,6 +120,9 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | `company_lookup`: Company lookup (official registration data, worldwide) | $0.01 |
 | `sec_company_report`: SEC company report (US listed companies) | $0.01 |
 | `package_check`: Package safety check (npm and PyPI) | $0.01 |
+| `tx_check`: Transaction check (Base and Ethereum) | $0.01 |
+| `contract_check`: Smart contract check (Base and Ethereum) | $0.01 |
+| `ens_lookup`: ENS name lookup (name to address and back) | $0.01 |
 
 One payment = one call, USDC on Base or Solana, or from store credits. A call that cannot answer charges nothing. Checked business leads are sold per lead by industry through the same door.
 
