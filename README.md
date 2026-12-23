@@ -114,6 +114,12 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | `vin_decode`: VIN decoder with safety recalls | $0.01 |
 | `github_repo_check`: GitHub repository check | $0.01 |
 | `read_feed`: Read a news feed (RSS or Atom) as JSON | $0.01 |
+| `token_check`: Token price and contract check (Base and Ethereum) | $0.01 |
+| `wallet_check`: Wallet balance check (Base and Ethereum in one call) | $0.01 |
+| `exchange_rates`: Exchange rates and currency conversion (ECB) | $0.01 |
+| `company_lookup`: Company lookup (official registration data, worldwide) | $0.01 |
+| `sec_company_report`: SEC company report (US listed companies) | $0.01 |
+| `package_check`: Package safety check (npm and PyPI) | $0.01 |
 
 One payment = one call, USDC on Base or Solana, or from store credits. A call that cannot answer charges nothing. Checked business leads are sold per lead by industry through the same door.
 
