@@ -93,7 +93,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 |---|---|
 | `security_headers`: Security headers check | $0.01 |
 | `email_domain_check`: E-mail domain check | $0.01 |
-| `website_check`: Website check | $0.02 |
+| `website_check`: Website check | $0.01 |
 | `contact_finder`: Business contact finder | $0.02 |
 | `ssl_certificate_check`: SSL certificate check | $0.01 |
 | `dns_health_check`: DNS health check | $0.01 |
@@ -104,7 +104,16 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | `tech_stack_detect`: Tech stack detector | $0.01 |
 | `domain_age_check`: Domain age and registration check | $0.02 |
 | `ai_readiness_check`: AI search readiness check | $0.02 |
+| `read_page`: Read a web page as clean text (Markdown) | $0.01 |
 | `full_site_scan`: Full site scan (all checks in one call) | $0.05 |
+| `email_address_check`: E-mail address check (is it real enough to mail?) | $0.01 |
+| `url_safety_check`: URL safety check (before an agent opens a link) | $0.01 |
+| `x402_endpoint_check`: x402 endpoint check (before you pay a paid API) | $0.01 |
+| `domain_report`: Domain report (registration, DNS, e-mail and SSL in one call) | $0.01 |
+| `weather_forecast`: Weather forecast (any place in the world) | $0.01 |
+| `vin_decode`: VIN decoder with safety recalls | $0.01 |
+| `github_repo_check`: GitHub repository check | $0.01 |
+| `read_feed`: Read a news feed (RSS or Atom) as JSON | $0.01 |
 
 One payment = one call, USDC on Base or Solana, or from store credits. A call that cannot answer charges nothing. Checked business leads are sold per lead by industry through the same door.
 
