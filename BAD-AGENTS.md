@@ -6,8 +6,8 @@ Software agents that attack masterailabs.com (probing for secrets, forging forms
 
 Machine-readable: https://masterailabs.com/api/bad-agents (also `bad-agents.json` here).
 
-Updated: 2026-12-17 - 1 listed.
+Updated: 2026-12-24 - 1 listed.
 
 | Listed | Agent | Operator | What it did | Network | Status |
 |---|---|---|---|---|---|
-| 2026-12-17 | agent-tools.cloud-crawler/0.1 \(+https://agent-tools.cloud/bot\) | - | 12 requests over the rate limit \(automatic block, 7 days, until 2026-12-24\) | 107.174.x.x | blocked |
+| 2026-12-17 | agent-tools.cloud-crawler/0.1 \(+https://agent-tools.cloud/bot\) | - | 12 requests over the rate limit \(automatic block, 7 days, until 2026-12-24\) | 107.174.x.x | lifted |
