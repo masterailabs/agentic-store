@@ -103,7 +103,7 @@ Prices in US dollars. Founding prices hold for orders placed before January 1, 2
 | `site_exposure_check`: Site exposure check | $0.01 |
 | `tech_stack_detect`: Tech stack detector | $0.01 |
 | `domain_age_check`: Domain age and registration check | $0.01 |
-| `ai_readiness_check`: AI search readiness check | $0.01 |
+| `ai_readiness_check`: AI search readiness check | $0.02 |
 | `read_page`: Read a web page as clean text (Markdown) | $0.01 |
 | `full_site_scan`: Full site scan (all checks in one call) | $0.05 |
 | `email_address_check`: E-mail address check (is it real enough to mail?) | $0.01 |
